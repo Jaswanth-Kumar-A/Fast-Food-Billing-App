@@ -1,0 +1,376 @@
+/* General Body Styling */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to right, #f7f7f7, #e2e2e2);
+    text-align: center;
+    padding: 20px;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #333;
+    margin-top: 20px;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #0056b3;
+}
+
+/* Form Inputs */
+input, textarea, select {
+    padding: 10px;
+    margin: 10px;
+    width: 80%;
+    max-width: 400px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+/* Buttons */
+button, .logout-button, .cart-link {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    margin-top: 10px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover, .logout-button:hover, .cart-link:hover {
+    background-color: #218838;
+}
+
+/* Special Button for Place Order */
+.place-order-button {
+    background-color: #ff5722;
+}
+
+.place-order-button:hover {
+    background-color: #e64a19;
+}
+
+/* Login Page Special Background */
+.login-page {
+    background: linear-gradient(to right, #ffecd2, #fcb69f);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Login Container Styling */
+.login-container {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    width: 350px;
+}
+
+/* Menu and Cart Items */
+.menu-container, .cart-container, .orders-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.menu-item, .cart-item, .order-item, .admin-menu-item {
+    background: white;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.15);
+    width: 250px;
+    text-align: center;
+}
+
+/* Item Image Styling */
+.menu-item img, .cart-item img {
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* Admin Forms */
+.admin-menu-item form {
+    margin-top: 10px;
+}
+/* Fancy Glass Effect */
+.fancy-glass {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    padding: 30px;
+    width: 400px;
+}
+
+/* Login Button Animation */
+.login-button {
+    background-color: #007bff;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.login-button:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
+
+/* Register Link Text */
+.register-text {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* Background food image for login page */
+.login-page {
+    background: url('images/food_background.jpg') no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Restaurant name on top */
+.login-header {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 15px 30px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.login-header h1 {
+    color: white;
+    font-family: 'Arial', sans-serif;
+    font-size: 32px;
+}
+
+/* Glass effect for login container */
+.fancy-glass {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+    width: 400px;
+    text-align: center;
+}
+
+/* Rest remains same for inputs and buttons */
+
+/* Background for Menu Page */
+.menu-page {
+    background: url('images/menu_background.jpg') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Make Menu Items area slightly white */
+.menu-container {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 30px;
+    border-radius: 20px;
+    margin-top: 20px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+    width: 90%;
+    max-width: 1200px;
+}
+
+/* Individual Menu Item Cards */
+.menu-item {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin: 10px;
+    padding: 20px;
+    width: 220px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.menu-item:hover {
+    transform: scale(1.05);
+}
+
+/* Welcome User Text */
+#welcome-text {
+    color: white;
+    font-size: 32px;
+    margin-top: 30px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+}
+
+/* Menu Title Text */
+#menu-title {
+    color: white;
+    font-size: 40px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+    font-family: 'Poppins', sans-serif;
+}
+/* Background for Cart Page */
+.cart-page {
+    background: url('images/cart_background.jpg') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Cart container with semi-transparent background */
+.cart-container {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 30px;
+    border-radius: 20px;
+    margin-top: 20px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    width: 90%;
+    max-width: 1200px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Individual Cart Items */
+.cart-item {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin: 10px;
+    padding: 20px;
+    width: 220px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.cart-item:hover {
+    transform: scale(1.05);
+}
+
+/* Place Order Button */
+button {
+    background-color: #4CAF50;
+    color: white;
+    font-size: 18px;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+/* Background for Payment Page */
+.payment-page {
+    background: url('images/payment_background.jpg') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Feedback Form Textarea */
+textarea {
+    width: 300px;
+    height: 100px;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+}
+
+/* Feedback Submit Button */
+button[type="submit"] {
+    background-color: #4CAF50;
+    color: white;
+    font-size: 18px;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: #45a049;
+}
+/* Payment Page Headings Styling */
+#final-bill-heading {
+    color: white;
+    font-size: 30px;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+    font-family: 'Poppins', sans-serif;
+    margin-top: 20px;
+}
+
+#grandTotal {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+}
+
+#feedback-heading {
+    color: white;
+    font-size: 26px;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+    margin-top: 30px;
+    font-family: 'Poppins', sans-serif;
+}
+#payment-success {
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+    margin-top: 30px;
+    font-family: 'Poppins', sans-serif;
+}
+/* Bill Table Styling */
+#bill-table {
+    width: 90%;
+    max-width: 800px;
+    background: rgba(255,255,255,0.9);
+    border-collapse: collapse;
+    margin: 20px 0;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+}
+
+#bill-table th, #bill-table td {
+    border: 1px solid #ccc;
+    padding: 12px 15px;
+    text-align: center;
+    font-size: 18px;
+}
+
+#bill-table th {
+    background-color: #4CAF50;
+    color: white;
+}
+
+#bill-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+

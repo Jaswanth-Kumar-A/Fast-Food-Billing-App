@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - Fast Food Billing System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="login-page">
+    <div class="login-container fancy-glass">
+        <h1>🍔 SRM Fast Food Centre</h1>
+        <h2>Welcome! Please Login</h2>
+
+        <form action="admin_login.php" method="POST">
+            <h3>Admin Login</h3>
+            <input type="text" name="username" placeholder="Admin Username" required><br><br>
+            <input type="password" name="password" placeholder="Admin Password" required><br><br>
+            <button type="submit" class="login-button">Login as Admin</button>
+        </form>
+
+        <hr>
+
+        <form action="user_login.php" method="POST">
+            <h3>Customer Login</h3>
+            <input type="email" name="email" placeholder="Customer Email" required><br><br>
+            <input type="password" name="password" placeholder="Password" required><br><br>
+            <button type="submit" class="login-button">Login as Customer</button>
+        </form>
+
+        <p class="register-text">Don't have an account? <a href="user_register.php">Register Here</a></p>
+    </div>
+</body>
+</html>
